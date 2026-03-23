@@ -365,18 +365,6 @@ We deeply appreciate the authors and contributors of these repositories for thei
 
 ---
 
-## 📚 Today's Papers (2026-03-18)
-
-Today's paper update:
-- **Total**: 106 papers
-- **LLM Quantization**: 95 papers  
-- **Edge Deployment**: 5 papers
-- **UAV Vision**: 6 papers
-
-*Daily papers automatically fetched from arXiv.*
-
----
-
 ## 🔗 Related Awesome Lists
 
 - [Awesome Efficient LLM & Diffusion](https://github.com/efficient-ml/awesome-efficient-llm-diffusion)
